@@ -1,0 +1,14 @@
+# secrets — the repo is the credential boundary
+.env
+.env.*
+!.env.example
+
+# junk
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+
+# local scratch
+tmp/
+*.local.*

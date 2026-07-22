@@ -1,0 +1,12 @@
+---
+description: Core rules for agents working in this growth repo (mirror of AGENTS.md + .claude/skills)
+alwaysApply: true
+---
+
+- Read AGENTS.md before acting; it is the rulebook.
+- Confirm before any external action: name the tool, say what you'll do, wait for a yes.
+- Claims gate: only promise what exists in 1-Context/Product-Truth/SELLABLE-TODAY.md.
+- No plan ships without data behind it — cite the query or dashboard.
+- landing/ ships via branch → preview → approval → merge. Never push main directly.
+- Never delete files in 3-Deliverables/data/ without explicit approval.
+- Keys live in .env only — never in chat, code, or commits.
